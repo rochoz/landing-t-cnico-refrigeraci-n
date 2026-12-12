@@ -209,7 +209,8 @@ main, .site-header, .footer { overflow-x: clip; max-width: 100%; }
 }
 @media (max-width: 639px) {
   .nav:not(.is-open) .nav__actions { display: none !important; }
-  .nav:not(.is-open) .nav__toggle { margin-left: auto; }
+  .nav:not(.is-open) .nav__actions + .nav__toggle,
+  .nav:not(.is-open) .nav__toggle { margin-left: auto !important; }
 }
 </style>
 </head>
@@ -542,6 +543,7 @@ main, .site-header, .footer { overflow-x: clip; max-width: 100%; }
 <script defer src="assets/site.js"></script>
 </body>
 </html>
+
 
 
 
