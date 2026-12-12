@@ -207,6 +207,10 @@ main, .site-header, .footer { overflow-x: clip; max-width: 100%; }
   .footer-brand { grid-column: auto; }
   .wa-float { right: 16px; bottom: calc(84px + env(safe-area-inset-bottom)); }
 }
+@media (max-width: 639px) {
+  .nav:not(.is-open) .nav__actions { display: none !important; }
+  .nav:not(.is-open) .nav__toggle { margin-left: auto; }
+}
 </style>
 </head>
 <body>
@@ -538,5 +542,6 @@ main, .site-header, .footer { overflow-x: clip; max-width: 100%; }
 <script defer src="assets/site.js"></script>
 </body>
 </html>
+
 
 
